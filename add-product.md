@@ -1,6 +1,9 @@
 ### Description:
 A admin can add or remove product from the catalog, must login before using this request
 
+### Request URL:
+/admin/catalog/add-product
+
 ### Request Body:
 `{
 "name":"green shoes",
