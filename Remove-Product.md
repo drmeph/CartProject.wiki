@@ -5,7 +5,7 @@ A admin can remove product from the catalog, must login before using this reques
 /admin/catalog/remove-product/[productId]
 
 ### Successful Response
-`{"message":"Product deleted Successfully","resultCode":"3"}`
+`{"message":"Product deleted Successfully","resultCode":"5"}`
 
 ### Failure Response
-`{"Message":"Delete Product Failed - cause","resultCode":"2"}`
+`{"Message":"Delete Product Failed - cause","resultCode":"4"}`
