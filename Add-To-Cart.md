@@ -1,5 +1,5 @@
 ### Description
-A customer can add or remove a product to the cart, this will lock the product from the inventory.
+A customer can add a product to the cart, this will lock the product from the inventory.
 IMPORTANT - the api does not handle session timeout and by extension doesn't release the locked resource automatically, it needs to be done manually.
 
 ### URL
